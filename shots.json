@@ -1,0 +1,6 @@
+[
+  { "name": "1-cover", "query": "?shot=cover&seed=1" },
+  { "name": "2-water", "query": "?shot=water&seed=1" },
+  { "name": "3-harvest", "query": "?shot=harvest&seed=1" },
+  { "name": "4-end", "query": "?shot=end&seed=1" }
+]

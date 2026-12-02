@@ -23,7 +23,7 @@ export function stageGarden(seed, shot) {
   garden.basket = [3, 2, 0, 0, 0, 0];
   garden.forecast.splice(8, 5, 'cloud', 'sun', 'rain', 'cloud', 'rain');
   garden.beds = COVER_BEDS.map(([id, stage, moisture]) => stagedBed(id, stage, moisture));
-  garden.event = 'Spring, season one of the almanac year. Rain arrives on Day 11.';
+  garden.event = 'Cloud cover today. Rain reaches the garden on Day 11.';
   view.tool = 'water';
   view.hover = 10;
   view.cursor = bedCursor(10);
@@ -73,10 +73,10 @@ function bedCursor(index) {
 }
 
 const COVER_BEDS = [
-  [0, 4, 2], [1, 3, 1], [2, 4, 2], [3, 2, 3], [5, 0, 1], [4, 1, 0],
-  [1, 3, 2], [0, 4, 3], [3, 3, 1], [2, 2, 0], [3, 2, 0], [2, 3, 3],
-  [5, 2, 3], [2, 3, 2], [0, 4, 0], [1, 2, 2], [4, 3, 1], [0, 4, 3],
-  [1, 0, 2], [1, 3, 2], [-1, 0, 0], [5, 1, 3], [3, 2, 2], [4, 4, 1],
+  [2, 4, 2], [0, 4, 3], [4, 3, 1], [5, 4, 0], [1, 3, 2], [3, 3, 3],
+  [4, 4, 1], [2, 3, 2], [1, 2, 0], [5, 4, 3], [3, 2, 0], [0, 3, 1],
+  [4, 2, 2], [1, 4, 0], [5, 1, 3], [2, 2, 1], [3, 3, 0], [0, 1, 2],
+  [1, 1, 1], [4, 2, 3], [2, 3, 2], [5, 1, 0], [3, 2, 1], [0, 1, 3],
 ];
 
 const RIPE_BEDS = [

@@ -7,7 +7,7 @@
 PETRICHOR is a 28-day spring gardening game about planting against the weather: a visible
 3-day rain forecast does the watering, so the skill is timing 6 crops with different clocks
 to the coming rain. 24 beds, soil moisture that carries between days, and a Wanted board
-that pays double for one crop every morning.
+that pays double for one crop every morning. The 28 days are Spring — season one of the almanac year, with Summer, Autumn and Winter still to come.
 
 ## Run it
 

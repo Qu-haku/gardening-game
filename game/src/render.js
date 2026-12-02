@@ -600,9 +600,10 @@ function renderSeasonLedger(ctx, garden) {
   const basket = basketValue(garden);
   const score = garden.coins + basket;
   ledgerPaper(ctx, 352, 112, 576, 583);
-  label(ctx, 'SEASON LEDGER — DAY 28/28', 640, 152, 32, P.moss,
+  label(ctx, 'SPRING LEDGER — DAY 28/28', 640, 150, 32, P.moss,
     { align: 'center', font: DISPLAY, weight: 800, width: 512 });
-  line(ctx, 389, 178, 891, 178, '#a67e4b', 2);
+  line(ctx, 389, 174, 891, 174, '#a67e4b', 2);
+  label(ctx, 'SEASON ONE OF THE ALMANAC YEAR', 640, 196, 17, P.moss, { align: 'center', weight: 800 });
   const rows = [
     ['Total earned', `${stats.totalEarned}c`],
     ['Crops harvested', stats.harvestedCount],
@@ -611,7 +612,7 @@ function renderSeasonLedger(ctx, garden) {
     ['Wanted 2× Bonus', `${stats.wantedBonus}c`],
     ['Beds wilted', stats.wiltedCount],
   ];
-  rows.forEach(([name, value], i) => ledgerRow(ctx, name, value, 390, 890, 210 + i * 44));
+  rows.forEach(([name, value], i) => ledgerRow(ctx, name, value, 390, 890, 224 + i * 41));
   box(ctx, 382, 464, 516, 91, P.moss, 4);
   label(ctx, 'FINAL SCORE', 403, 491, 23, P.cream, { weight: 850 });
   label(ctx, `${garden.coins}c banked + ${basket}c basket`, 403, 528, 21, '#e4d7ad', { font: MONO, weight: 700 });
